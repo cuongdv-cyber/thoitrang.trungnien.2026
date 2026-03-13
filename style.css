@@ -1,0 +1,195 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter;
+color:#333;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+.header{
+border-bottom:1px solid #eee;
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:#444;
+}
+
+.hero{
+padding:70px 0;
+background:#faf7ff;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.hero h1{
+font-family:Playfair Display;
+font-size:36px;
+color:#6b4ca4;
+margin-bottom:20px;
+}
+
+.btn-primary{
+background:#8f74d6;
+color:white;
+padding:14px 28px;
+border-radius:6px;
+text-decoration:none;
+display:inline-block;
+}
+
+.collections{
+padding:60px 0;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+margin-top:40px;
+}
+
+.product{
+cursor:pointer;
+transition:0.3s;
+}
+
+.product:hover{
+transform:translateY(-5px);
+}
+
+.product img{
+width:100%;
+border-radius:8px;
+}
+
+.contact{
+padding:70px 0;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+button{
+background:#8f74d6;
+color:white;
+padding:14px;
+border:none;
+border-radius:6px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#f6f6f6;
+margin-top:40px;
+}
+
+
+/* MODAL */
+
+.modal{
+display:none;
+position:fixed;
+z-index:999;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+}
+
+.modal-content{
+background:white;
+width:90%;
+max-width:500px;
+margin:8% auto;
+padding:30px;
+border-radius:8px;
+text-align:center;
+position:relative;
+}
+
+.modal-content img{
+width:100%;
+border-radius:6px;
+margin-bottom:20px;
+}
+
+.close{
+position:absolute;
+right:20px;
+top:10px;
+font-size:28px;
+cursor:pointer;
+}
+
+.modal-btn{
+margin-top:20px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+.hero-grid{
+grid-template-columns:1fr;
+}
+
+.product-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:600px){
+
+.product-grid{
+grid-template-columns:1fr;
+}
+
+.hero h1{
+font-size:28px;
+}
+
+}

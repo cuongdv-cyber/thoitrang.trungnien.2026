@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thời Trang Trung Niên</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+<div class="container nav">
+
+<div class="logo">
+<img src="logo.png" alt="logo">
+</div>
+
+<nav>
+<ul>
+<li><a href="#collections">Bộ sưu tập</a></li>
+<li><a href="#features">Ưu điểm</a></li>
+<li><a href="#reviews">Khách hàng</a></li>
+<li><a href="#contact">Liên hệ</a></li>
+</ul>
+</nav>
+
+</div>
+</header>
+
+
+<section class="hero">
+<div class="container hero-grid">
+
+<div class="hero-text">
+<h1>Thanh lịch mỗi ngày – Thời trang dành riêng cho phụ nữ trung niên</h1>
+<p>
+Thiết kế tinh tế, form dáng dễ mặc, chất vải mềm thoáng giúp bạn luôn
+thoải mái và tự tin trong mọi khoảnh khắc thường ngày.
+</p>
+
+<a href="#collections" class="btn-primary">
+Khám phá bộ sưu tập
+</a>
+
+</div>
+
+<div class="hero-image">
+<img src="hero.jpg">
+</div>
+
+</div>
+</section>
+
+
+
+<section class="collections" id="collections">
+
+<div class="container">
+
+<h2>Bộ sưu tập nổi bật</h2>
+
+<div class="product-grid">
+
+<div class="product"
+data-name="Áo trung niên thanh lịch"
+data-img="p1.jpg"
+data-desc="Thiết kế thanh lịch, chất vải mềm thoáng, dễ phối cho nhiều dịp.">
+
+<img src="p1.jpg">
+<h3>Áo trung niên thanh lịch</h3>
+
+</div>
+
+
+<div class="product"
+data-name="Set bộ thoải mái"
+data-img="p2.jpg"
+data-desc="Set bộ nhẹ nhàng, form gọn gàng, phù hợp mặc hàng ngày.">
+
+<img src="p2.jpg">
+<h3>Set bộ thoải mái</h3>
+
+</div>
+
+
+<div class="product"
+data-name="Váy trung niên"
+data-img="p3.jpg"
+data-desc="Thiết kế nữ tính, giúp tôn dáng và mang lại sự thanh lịch.">
+
+<img src="p3.jpg">
+<h3>Váy trung niên</h3>
+
+</div>
+
+
+<div class="product"
+data-name="Quần dễ mặc"
+data-img="p4.jpg"
+data-desc="Chất vải co giãn nhẹ, dễ vận động và thoải mái cả ngày.">
+
+<img src="p4.jpg">
+<h3>Quần dễ mặc</h3>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="contact" id="contact">
+
+<div class="container">
+
+<h2>Để lại thông tin</h2>
+
+<form id="form">
+
+<input type="text" placeholder="Họ tên" required>
+
+<input type="tel" placeholder="Số điện thoại" required>
+
+<input type="text" placeholder="Sản phẩm quan tâm">
+
+<button type="submit">
+Gửi thông tin
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+
+<footer>
+<div class="container">
+<p>© 2026 Thời Trang Trung Niên</p>
+</div>
+</footer>
+
+
+
+<!-- Modal -->
+
+<div id="productModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close">&times;</span>
+
+<img id="modalImg">
+
+<h3 id="modalTitle"></h3>
+
+<p id="modalDesc"></p>
+
+<a href="#contact" class="btn-primary modal-btn">
+Đặt sản phẩm này
+</a>
+
+</div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
